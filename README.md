@@ -1,6 +1,13 @@
 # KERNHALL – Website
 
-Fertige statische Website für **https://kernhall.de**.
+Statische Website für **https://kernhall.de** (GitHub Pages, Branch `main`, Root).
+
+## Pflege – wichtig
+- Änderungen nur über Branch + Pull Request, kein direkter Push auf `main`.
+- Führende Quelle für Titel, Termine und Links: DistroKid/HyperFollow.
+- Songseiten schalten sich per `scripts/song-page.js` am Release-Tag frei.
+- Pro Release (freitags) zusätzlich ergänzen: Eintrag in `sitemap.xml` und in der statischen Songliste in `index.html` (zwischen `SONG-CATALOGUE:START/END`). Unveröffentlichte Songs dort nicht eintragen.
+- **`scripts/generate_song_pages.py` ist veraltet** und überschreibt die aktuellen Songseiten (Release-Sperre, HALL-Videotext). Nicht ausführen, bis es angepasst ist.
 
 ## Inhalt
 - `index.html` – Startseite
@@ -8,7 +15,7 @@ Fertige statische Website für **https://kernhall.de**.
 - `kernhall-*.png`, `kern-cover.png`, `favicon.png` – Bilder direkt im Hauptverzeichnis
 - `CNAME` – Custom Domain `kernhall.de`
 - `robots.txt` + `sitemap.xml` – Google/SEO
-- `impressum.html` – **muss vor Veröffentlichung ergänzt werden**
+- `impressum.html` – Impressum (Anbieterangaben nach § 5 DDG)
 - `datenschutz.html` – schlanke Datenschutzseite ohne Tracking
 
 ## GitHub Pages – iPhone / Safari
@@ -41,7 +48,7 @@ Optional zusätzlich IPv6/AAAA:
 - `@` → `2606:50c0:8003::153`
 
 Für `www.kernhall.de`:
-- `www` → CNAME auf `<DEIN-GITHUB-BENUTZERNAME>.github.io`
+- `www` → CNAME auf `kernhall.github.io`
 
 GitHub empfiehlt bei einer Apex-Domain zusätzlich die `www`-Variante. GitHub leitet bei korrekter Konfiguration zwischen beiden Varianten um.
 
